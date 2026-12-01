@@ -19,7 +19,7 @@ a {
 }
 
 .paginas {
-     text-decoration: none;
+    text-decoration: none;
     color: white;
 }
 
@@ -104,6 +104,35 @@ li > a:hover {
     color: #f8ef22;
 }
 
+#todos-productos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+button {
+    background-color: #ed1f24;
+    color: white;
+    padding: 1%;
+    padding-left: 5%;
+    padding-right: 5%;
+    border-radius: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    background-color: #f8ef22;
+    color: #180c0c;
+    transform: translateY(-3px); /* Sube 3px */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-danger:hover {
+    background-color: #f8ef22;
+    color: #180c0c;
+}
+
+/* CARDS */
 .productos {
     display: flex;
     justify-content: center;
@@ -119,8 +148,8 @@ li > a:hover {
     width: 300px;
     height: auto;
     padding: 10px;
-    border: 2px solid #ed1f24;
     border-radius: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
     margin: 20px;
     overflow: hidden; /* evita cualquier desbordamiento visual */
 }
@@ -130,31 +159,24 @@ li > a:hover {
     object-fit: contain;
 }
 
-button {
-    background-color: #ed1f24;
-    color: white;
-    padding: 1%;
-    border-radius: 10px;
-}
-
-.btn-danger:hover {
-    background-color: #f8ef22;
-    color: #180c0c;
-}
-
 .compra-contenedor {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 10px;
     margin-top: 15px;
+    padding: 7%;
 }
 
 .compra-contenedor > button {
     background-color: #f8ef22;
     color: #180c0c;
     border-color: #f8ef22;
+    padding: 3%;
+    padding-left: 6%;
+    padding-right: 6%;
 }
+/* FIN CARDS */
 
 .yacasi {
     text-align: center;
