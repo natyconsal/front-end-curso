@@ -5,17 +5,34 @@
   font-style: normal;
 }
 
+.dm-sans {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100%;
+  font-style: normal;
+}
+
+.plus-jakarta-sans {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100%;
+  font-style: normal;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: "Montserrat";
+    font-family: "DM Sans";
 }
 
+
+/* NAV BAR */
 a {
     text-decoration: none;
     color: #180c0c;
-    font-weight: bold;
+    font-weight: 500;
+
 }
 
 .paginas {
@@ -24,8 +41,8 @@ a {
 }
 
 .paginas:hover {
-    color: #f8ef22;
-    border-bottom: 2px solid #f8ef22;
+    color: #f29cb7;
+    border-bottom: 2px solid #f29cb7;
 }
 
 nav {
@@ -39,6 +56,7 @@ nav {
     padding-left: 5%;
     padding-right: 5%;
     text-decoration: none;
+    font-size: 1.2em;
 }
 
 ul {
@@ -54,7 +72,7 @@ ul {
 }
 
 .pages {
-    background-color: #180c0c;
+    background-color: #2d2929;
     list-style: none;
     display: flex;
     justify-content: center;
@@ -70,21 +88,28 @@ li {
 }
 
 li > a:hover {
-    color: #ed1f24;
-    border-bottom: 2px solid #ed1f24;
+    color: #21755e;
+    border-bottom: 2px solid #21755e;
 }
+/* FIN NAV BAR */
 
+/* HERO */
 .hero {
-    background-image:  linear-gradient(rgba(255, 253, 253, 0.6), rgba(255, 255, 255, 0.6)), url("imagenes/heroimage.jpeg");
+    background-image:  linear-gradient(rgba(0, 0, 0, 0.6), rgba(255, 255, 255, 0.6)), url("imagenes/heroimage.jpeg");
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    height: 60vh;
+    height: 85vh;
     width: 100%;
     background-size: cover;
-    background-position: top 5% center;
+    background-position: top 50% center;
     padding: 0 80px;
     margin-bottom: 40px;
+    font-size: 1.7em;
+}
+
+.heroTitulo {
+    font-size: 2em;
 }
 
 .hero-content {
@@ -94,15 +119,19 @@ li > a:hover {
 
 .hero-b {
     margin-top: 10px;
-    background-color: #ed1f24;
-    color: white;
+    background-color: #f29cb7;
+    border-color: #f29cb7;
+    color: #2d2929;
     padding: 2%;
     border-radius: 10px;
+    font-size: 0.7em;
 }
 
-.ofertas {
-    color: #f8ef22;
+.hero-b:hover {
+    color: white;
+    border-color: #21755e;
 }
+/* FIN HERO */
 
 #todos-productos {
     display: flex;
@@ -110,9 +139,17 @@ li > a:hover {
     align-items: center;
 }
 
+.inicio {
+    color: #21755e;
+    font-weight: 1000;
+}
+
+/* BOTONES */
 button {
-    background-color: #ed1f24;
+    background-color: #f29cb7;
+    border-color: #f29cb7;
     color: white;
+    font-weight: 800;
     padding: 1%;
     padding-left: 5%;
     padding-right: 5%;
@@ -121,18 +158,32 @@ button {
 }
 
 button:hover {
-    background-color: #f8ef22;
-    color: #180c0c;
+    background-color: #21755e;
+    border-color: #21755e;
+    color: white;
     transform: translateY(-3px); /* Sube 3px */
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
 }
 
-.btn-danger:hover {
-    background-color: #f8ef22;
-    color: #180c0c;
+.btn-danger {
+    background-color: #f29cb7;
+    border-color: #f29cb7;
+    color: #2d2929;
 }
 
+.btn-danger:hover {
+    background-color: #21755e;
+    border-color: #21755e;
+    color: #ffffff;
+}
+/* FIN BOTONES */
+
 /* CARDS */
+.cardProducto {
+    font-weight: 800;
+    color: white;
+}
+
 .productos {
     display: flex;
     justify-content: center;
@@ -169,12 +220,18 @@ button:hover {
 }
 
 .compra-contenedor > button {
-    background-color: #f8ef22;
+    background-color: #f29cb7;
     color: #180c0c;
-    border-color: #f8ef22;
+    border-color: #f29cb7;
     padding: 3%;
     padding-left: 6%;
     padding-right: 6%;
+}
+
+.compra-contenedor > button:hover{
+    background-color: #21755e;
+    border-color: #21755e;
+    color: white;
 }
 /* FIN CARDS */
 
@@ -189,11 +246,14 @@ button:hover {
 
 .casi{
     font-weight: bold;
+    border-color: #f29cb7;
+    color: #2d2929;
 }
 
 .casi:hover {
-    background-color: #f8ef22;
-    color: #180c0c;
+    background-color: #21755e;
+    border-color: #21755e;
+    color: white;
 }
 
 .contacto {
@@ -217,7 +277,7 @@ button:hover {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background-color: #180c0c;
+    background-color: #2d2929;
     color: #ffffff;
     text-align: center;
     align-items: center;
@@ -262,6 +322,9 @@ button:hover {
     .form {
         width: 300px;
     }
+    .hero {
+        font-size: 1.7em;
+    }
 }
 
 @media (max-width: 770px){
@@ -269,6 +332,11 @@ button:hover {
         width: 90%;
         justify-content: center;
     }
+    .hero {
+    justify-content: center;
+    text-align: center;
+    font-size: 2em;
+}
 }
 
 @media (max-width: 600px) {
@@ -293,6 +361,7 @@ li {
 }
 .hero {
     text-align: center;
+    font-size: 1.5em;
 }
 }
 

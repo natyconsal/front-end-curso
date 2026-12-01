@@ -6,7 +6,7 @@ const catalogo = [
   { titulo: "Collar sol", precio: 22000, categoria: "collares", descripcion: "Cadena combinada con un colgante de sol", img: "../imagenes/collar_sol.jpg" },
 ];
 
-const contenedor = document.getElementById("productos");
+const contenedorContenedor = document.getElementById("collares");
 
 // funcion para crear las cards
 function crearCard (producto) {
@@ -56,6 +56,6 @@ function crearCard (producto) {
 catalogo.forEach(producto => {
   if (producto.categoria === "collares") {
   const tarjeta = crearCard(producto);
-  contenedor.appendChild(tarjeta);
+  contenedorContenedor.appendChild(tarjeta);
   }
 });
