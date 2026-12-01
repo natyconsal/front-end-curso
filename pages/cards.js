@@ -1,12 +1,22 @@
 // CATALOGO
 const catalogo = [
   { titulo: "Collar estrella", precio: 25000, categoria: "collares", descripcion: "Cadena gruesa con enganche de estrella", img: "../imagenes/collar_estrella.jpg" },
-  { titulo: "Collar estrellas", precio: 22000, categoria: "collares", descripcion: "Collar con eslabones de estrellas tipo choker", img: "../imagenes/collar_estrella2.jpg" },
+  { titulo: "Choker estrellas", precio: 22000, categoria: "collares", descripcion: "Collar con eslabones de estrellas", img: "../imagenes/collar_estrella2.jpg" },
   { titulo: "Colgante estrella", precio: 250000, categoria: "collares", descripcion: "Cadena gruesa con un colgante de estrellas", img: "../imagenes/collar_estrella3.jpg" },
   { titulo: "Collar sol", precio: 22000, categoria: "collares", descripcion: "Cadena combinada con un colgante de sol", img: "../imagenes/collar_sol.jpg" },
+  { titulo: "Collar estrellado", precio: 17000, categoria: "collares", descripcion: "Cadena de pequeñas estrellas seguidas", img: "../imagenes/collar_estrella4.jpg" },
+  { titulo: "Choker plateado", precio: 19000, categoria: "collares", descripcion: "Collar tipo choker ", img: "../imagenes/collar_chapitas.jpg" },
+  { titulo: "Collar broche", precio: 20000, categoria: "collares", descripcion: "Cadena gruesa con un broche", img: "../imagenes/collar_broche.jpg" },
+  { titulo: "Collar perla", precio: 20000, categoria: "collares", descripcion: "Cadena combinada con un lado perlado", img: "../imagenes/collar_broche.jpg" },  
+  { titulo: "Anillo #1", precio: 7000, categoria: "anillos", descripcion: "Anillo plateado de tres filas", img: "../imagenes/anillo1.jpg" },  
+  { titulo: "Anillo #2", precio: 9000, categoria: "anillos", descripcion: "Anillo plateado relugalable", img: "../imagenes/anillo2.jpg" },  
+  { titulo: "Anillo #3", precio: 7000, categoria: "anillos", descripcion: "Anillo plateado relugalable", img: "../imagenes/anillo3.jpg" },  
+  { titulo: "Anillo #4", precio: 7000, categoria: "anillos", descripcion: "Anillo plateado con un nudo", img: "../imagenes/anillo4.jpg" },  
+  { titulo: "Anillo #5", precio: 8000, categoria: "anillos", descripcion: "Anillo plateado noche estrellada", img: "../imagenes/anillo5.jpg" },  
+  { titulo: "Anillo #6", precio: 8000, categoria: "anillos", descripcion: "Anillo plateado con cadenas", img: "../imagenes/anillo6.jpg" },  
+  { titulo: "Anillo #7", precio: 9000, categoria: "anillos", descripcion: "Anillo plateado de hojas", img: "../imagenes/anillo7.jpg" },  
+  { titulo: "Anillo #8", precio: 10000, categoria: "anillos", descripcion: "Anillo plateado gran cadena", img: "../imagenes/anillo8.jpg" },  
 ];
-
-const contenedorContenedor = document.getElementById("collares");
 
 // funcion para crear las cards
 function crearCard (producto) {
@@ -32,30 +42,27 @@ function crearCard (producto) {
   const boton = document.createElement("button");
   divBoton.appendChild(boton)
   boton.textContent = "Agregar al carrito";
- 
-
-
-
 
   card.appendChild(imagen);
   card.appendChild(nombre);
   card.appendChild(precio);
   card.appendChild(descripcion);
   card.appendChild(divBoton);
-  
-
-  if (producto.precio > 100000){
-    card.classList.add("destacada");
-  }
 
   return card;
 };
 
-// forEach para que las cards aparezcan en el HTML
+const contenedorCollares = document.getElementById("collares");
+const contenedorAnillos = document.getElementById("anillos");
 
+// forEach para que las cards aparezcan en el HTML
 catalogo.forEach(producto => {
-  if (producto.categoria === "collares") {
-  const tarjeta = crearCard(producto);
-  contenedorContenedor.appendChild(tarjeta);
+  if (producto.categoria === "collares" && contenedorCollares) {
+    const tarjeta = crearCard(producto);
+    contenedorCollares.appendChild(tarjeta);
+  } else if (producto.categoria === "anillos" && contenedorAnillos) {
+    const tarjeta = crearCard(producto);
+    contenedorAnillos.appendChild(tarjeta);
   }
 });
+
