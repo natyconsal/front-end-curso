@@ -16,6 +16,12 @@ const catalogo = [
   { titulo: "Anillo #6", precio: 8000, categoria: "anillos", descripcion: "Anillo plateado con cadenas", img: "../imagenes/anillo6.jpg" },  
   { titulo: "Anillo #7", precio: 9000, categoria: "anillos", descripcion: "Anillo plateado de hojas", img: "../imagenes/anillo7.jpg" },  
   { titulo: "Anillo #8", precio: 10000, categoria: "anillos", descripcion: "Anillo plateado gran cadena", img: "../imagenes/anillo8.jpg" },  
+  { titulo: "Anillo #9", precio: 7000, categoria: "anillos", descripcion: "Anillo dorado regulable", img: "../imagenes/anillo9.jpg" },  
+  { titulo: "Anillo #10", precio: 7000, categoria: "anillos", descripcion: "Anillo dorado zigzag", img: "../imagenes/anillo10.jpg" },  
+  { titulo: "Anillo #11", precio: 8000, categoria: "anillos", descripcion: "Anillo dorado cadena", img: "../imagenes/anillo11.jpg" },  
+  { titulo: "Anillo #12", precio: 8000, categoria: "anillos", descripcion: "Anillo dorado circulo", img: "../imagenes/anillo12.jpg" },  
+  { titulo: "Anillo #13", precio: 8000, categoria: "anillos", descripcion: "Anillo dorado triple", img: "../imagenes/anillo13.jpg" },  
+  { titulo: "Anillo #14", precio: 8000, categoria: "anillos", descripcion: "Anillo dorado regulable", img: "../imagenes/anillo14.jpg" },  
 ];
 
 // funcion para crear las cards
@@ -51,18 +57,4 @@ function crearCard (producto) {
 
   return card;
 };
-
-const contenedorCollares = document.getElementById("collares");
-const contenedorAnillos = document.getElementById("anillos");
-
-// forEach para que las cards aparezcan en el HTML
-catalogo.forEach(producto => {
-  if (producto.categoria === "collares" && contenedorCollares) {
-    const tarjeta = crearCard(producto);
-    contenedorCollares.appendChild(tarjeta);
-  } else if (producto.categoria === "anillos" && contenedorAnillos) {
-    const tarjeta = crearCard(producto);
-    contenedorAnillos.appendChild(tarjeta);
-  }
-});
 
