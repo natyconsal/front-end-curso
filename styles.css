@@ -144,9 +144,17 @@ li > a:hover {
     align-items: center;
 }
 
+#best-sellers {
+    display: flex;
+    align-items: center;
+}
+
 .inicio {
     color: #21755e;
     font-weight: 1000;
+    font-size: 3em;
+    text-align: center;
+    margin-top: 50px;
 }
 
 /* BOTONES */

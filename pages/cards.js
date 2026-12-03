@@ -2,7 +2,7 @@
 const catalogo = [
   { titulo: "Collar estrella", precio: 25000, categoria: "collares", descripcion: "Cadena gruesa con enganche de estrella", img: "../imagenes/collar_estrella.jpg" },
   { titulo: "Choker estrellas", precio: 22000, categoria: "collares", descripcion: "Collar con eslabones de estrellas", img: "../imagenes/collar_estrella2.jpg" },
-  { titulo: "Colgante estrella", precio: 250000, categoria: "collares", descripcion: "Cadena gruesa con un colgante de estrellas", img: "../imagenes/collar_estrella3.jpg" },
+  { titulo: "Colgante estrella", precio: 25000, categoria: "collares", descripcion: "Cadena gruesa con un colgante de estrellas", img: "../imagenes/collar_estrella3.jpg" },
   { titulo: "Collar sol", precio: 22000, categoria: "collares", descripcion: "Cadena combinada con un colgante de sol", img: "../imagenes/collar_sol.jpg" },
   { titulo: "Collar estrellado", precio: 17000, categoria: "collares", descripcion: "Cadena de pequeñas estrellas seguidas", img: "../imagenes/collar_estrella4.jpg" },
   { titulo: "Choker plateado", precio: 19000, categoria: "collares", descripcion: "Collar tipo choker ", img: "../imagenes/collar_chapitas.jpg" },
@@ -58,3 +58,15 @@ function crearCard (producto) {
   return card;
 };
 
+const paginaPrincipal = document.getElementById("best-sellers");
+
+function dibujar(lista) {
+  paginaPrincipal.innerHTML = "";
+  lista.forEach(producto => {
+    paginaPrincipal.appendChild(crearCard(producto));
+  });
+}
+
+const bestSellers = catalogo.filter(producto => producto.precio < 20000 && producto.categoria === "collares");
+
+dibujar(bestSellers);

@@ -10,7 +10,7 @@ function dibujar(lista) {
   });
 }
 
-// el buscador llama a esa función con una lista filtrada cada vez que cambia el texto.
+// el buscador llama a esa función con una lista filtrada cada vez que cambia el texto
 buscador.addEventListener("input", () => {
   const texto = buscador.value.toLowerCase();
 

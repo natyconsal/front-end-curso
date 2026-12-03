@@ -2,7 +2,7 @@ const contenedorAnillos = document.getElementById("anillos");
 const soloAnillos = catalogo.filter(producto => producto.categoria === "anillos");
 const filtro = document.getElementById("filtro-categoria");
 
-// Carga inicial solo con anillos
+// carga inicial solo con anillos
 dibujar(soloAnillos);
 
 
@@ -23,7 +23,6 @@ filtro.addEventListener("change", () => {
   }
 });
 
-// Carga inicial solo con anillos
 dibujar(soloAnillos);
 
 // primera card, su boton cambia de color
